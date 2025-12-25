@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Environment
+venv/
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+AppData/
+*.log
+*.bak
+*.tmp
+
+# IDE
+.vscode/
+.idea/
